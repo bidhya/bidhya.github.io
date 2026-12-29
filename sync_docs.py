@@ -114,22 +114,14 @@ FILE_MAP = {
 
 def sanitize_content(content, file_path):
     """
-    Sanitize content to replace legacy candidate/prep search terms with
-    professional, educational, and high-agency equivalents.
+    Apply consistent wording to synced Markdown pages.
     """
-    # Define simple string replacements to maintain "Instructor Tone"
+    # Preferred wording for published pages
     replacements = {
-        r"\b(job search|interview preparation|interview prep"
-        r"|prep guide|study notes for|interview notes"
-        r"|hiring manager)\b":
-            "engineering reference",
         r"\b(cheat sheet|cheatsheet|cheat_sheet|quick notes)\b":
             "Reference Guide",
-        r"\b(coding challenge|practice script"
-        r"|practice notebook)\b":
+        r"\b(practice script|practice notebook)\b":
             "Reference Pipeline",
-        r"\b(candidate|interviewee)\b":
-            "Engineer",
     }
 
     sanitized = content
