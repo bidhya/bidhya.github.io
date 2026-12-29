@@ -11,7 +11,7 @@ tags:
 * **The Physics Bridge:** Model temperature is mathematically derived from the Boltzmann distribution.
 * **The Setting Knob:** Temperature is the independent knob used to inflate or deflate natural token entropy.
 * **Ground State (T = 0):** Zero entropy. Perfectly deterministic. The model always picks the highest-probability token. Useful for strict syntax coding.
-* **Excited State (T = 1):** High entropy. Probability distributions flatten. Lower-probability tokens gain a fighting chance. Useful for creative brainstorming.
+* **Excited State (T = 1):** The model's learned distribution, sampled without rescaling. Lower-probability tokens keep their natural chance, and values above 1 flatten the distribution further. Useful for creative brainstorming.
 
 ## 2. Standard Models vs. Reasoning Models
 * **Standard Models (e.g., Claude Sonnet/Haiku, Llama 3):** High temperature (T=1) forces linear next-token guessing. This often causes syntax errors, hallucinations, and nice-sounding gibberish.

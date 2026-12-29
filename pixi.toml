@@ -1,8 +1,8 @@
 [workspace]
-authors = ["bidhya <yadav.111@osu.edu>"]
+authors = ["bidhya <bidhyananda@gmail.com>"]
 channels = ["conda-forge"]
 name = "githubio"
-platforms = ["linux-64"]
+platforms = ["linux-64", "osx-arm64"]
 version = "0.1.0"
 
 [tasks]
