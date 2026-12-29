@@ -20,13 +20,6 @@ __pycache__/
 .vscode/
 .idea/
 
-# AI Agent instruction references containing private/raw details
-AGENTS.md
-CLAUDE.md
-README.md
+# Local planning files
 JUPYTER_RENDER_AGENT.md
-GIT_BRANCHING_PLAN.md
 SITE_REFACTOR_PLAN.md
-
-# Local-only scratchpads & notes workspace
-_notes/
